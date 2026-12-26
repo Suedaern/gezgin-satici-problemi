@@ -1,0 +1,22 @@
+{
+  "selection_rule": "minimum mean final cost over tuning seeds; ties -> lower sample std; then predefined candidate order",
+  "tuning_seeds": [
+    11,
+    33,
+    55
+  ],
+  "fe_budget": 24570,
+  "selected_at": "2026-12-22T17:01:36",
+  "GA": {
+    "parameter": "mutation_rate",
+    "value": 0.15,
+    "mean": 736.6667,
+    "std": 24.1937
+  },
+  "ACO": {
+    "parameter": "rho",
+    "value": 0.5,
+    "mean": 728.6667,
+    "std": 5.5076
+  }
+}

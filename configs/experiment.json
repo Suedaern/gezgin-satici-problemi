@@ -1,0 +1,37 @@
+{
+  "description": "DANTZIG42 GA vs ACO comparison protocol (fixed before experiments)",
+  "fe_budget": 24570,
+  "reduced_fe_budget": 12138,
+  "use_reduced_budget": false,
+  "tuning_seeds": [11, 33, 55],
+  "final_seeds": [7, 21, 42, 77, 99],
+  "checkpoint_fractions": [0.25, 0.5, 0.75, 1.0],
+  "reference_optimum": {
+    "value": 699,
+    "source": "TSPLIB dantzig42 (Reinelt 1991); supplied matrix verified identical to TSPLIB EXPLICIT LOWER_DIAG_ROW data",
+    "usage": "reporting only (optimality gap); never used by the algorithms"
+  },
+  "ga": {
+    "defaults": {
+      "population_size": 150,
+      "crossover_rate": 0.85,
+      "mutation_rate": 0.25,
+      "tournament_size": 4,
+      "elitism": 2
+    },
+    "tuned_parameter": "mutation_rate",
+    "candidates": [0.15, 0.25, 0.35]
+  },
+  "aco": {
+    "defaults": {
+      "n_ants": 42,
+      "alpha": 1.0,
+      "beta": 4.0,
+      "rho": 0.30,
+      "q": 100.0,
+      "initial_pheromone": 1.0
+    },
+    "tuned_parameter": "rho",
+    "candidates": [0.20, 0.30, 0.50]
+  }
+}
